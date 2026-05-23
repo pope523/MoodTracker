@@ -1,0 +1,18 @@
+# Add this to your automations.yaml in Home Assistant.
+# The webhook receives JSON from the watch app and calls the pyscript service.
+
+- id: mood_tracker_webhook_log
+  alias: Mood Tracker - Log Entry from Watch
+  description: Receives mood entries from Galaxy Watch via webhook and logs them to a JSONL file
+  triggers:
+  - trigger: webhook
+    webhook_id: mood_tracker_entry
+    allowed_methods:
+    - POST
+    local_only: true
+  conditions: []
+  actions:
+  - action: pyscript.mood_tracker_log
+    data:
+      timestamp: "{{ trigger.json.timestamp }}"
+      voice_transcript: "{{ trigger.json.voice_transcript }}"

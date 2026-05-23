@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mood Tracker</string>
+    <string name="speak_prompt">How are you feeling?</string>
+    <string name="btn_speak">Speak</string>
+    <string name="btn_submit">Submit</string>
+    <string name="btn_re_record">Re-record</string>
+    <string name="notification_channel_name">Mood Check-in</string>
+    <string name="notification_title">How are you feeling?</string>
+    <string name="notification_text">Tap to record a mood entry</string>
+    <string name="submitted">Saved!</string>
+    <string name="settings_title">Settings</string>
+</resources>
